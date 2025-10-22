@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import pygame
 import random
 from dataclasses import dataclass
